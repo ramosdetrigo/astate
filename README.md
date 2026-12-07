@@ -1,0 +1,21 @@
+# Trabalho final Inteligência Computacional pra Jogos
+Aluna: Júlia Andrade Ramos
+Matrícula: 558279
+
+Pequeno exemplo de jogo de correr de zumbis: zumbis tem 3 **estados**, patrulhar, perseguir e farejar. 
+
+Eles procuram caminhos aleatórios e perseguem o player pelo labirinto usando **a-star**.
+
+```
+patrulhar -----viu-player----> perseguir
+perseguir ----perdeu-player--> farejar
+farejar   -----viu-player----> perseguir
+farejar   -----timeout-3s----> patrulhar
+```
+
+Feito em [`Love2D`](https://love2d.org/) (linguagem de programação `lua`)
+
+Práticas de engsoft:
+- programação orientada a objetos
+- composição
+- objetivos anotados em um pequeno kanban durante o desenvolvimento

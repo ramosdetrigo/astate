@@ -1,0 +1,9 @@
+{
+    "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+    "runtime.version": "LuaJIT",
+    "workspace.library": ["/home/julia/Desktop/Projects/love2d/love2d-luacats"],
+    "runtime.special": {
+        "love.filesystem.load": "loadfile"
+    },
+    "diagnostics.disable": ["redefined-local", "duplicate-set-field"]
+}
