@@ -17,6 +17,8 @@ farejar   -----timeout-3s----> patrulhar
 
 Feito em [`Love2D`](https://love2d.org/) (linguagem de programação `lua`)
 
+Para rodar basta ter o Love2D instalado no sistema e executar `love .` na pasta raiz. (Ou arrastar a pasta para o executável do love2d no windows.)
+
 Práticas de engsoft:
 - programação orientada a objetos
 - composição
