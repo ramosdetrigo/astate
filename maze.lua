@@ -118,7 +118,9 @@ function maze.prim(width, height, delete_rate)
 
     for y, row in ipairs(new_maze.grid) do
         for x, cell in ipairs(row) do
-            if x % 2 ~= y % 2 and cell == new_maze.wall and rand() < delete_rate then
+            if x > 1 and x < width * 2 + 1 and y < height * 2 + 1 and y > 1
+                and x % 2 ~= y % 2 and cell == new_maze.wall
+                and rand() < delete_rate then
                 new_maze.grid[y][x] = 0
             end
         end

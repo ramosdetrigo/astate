@@ -6,6 +6,8 @@ Pequeno exemplo de jogo de correr de zumbis: zumbis tem 3 **estados**, patrulhar
 
 Eles procuram caminhos aleatórios e perseguem o player pelo labirinto usando **a-star**.
 
+Ele executa o a-star utilizando um Seek/Arrive simples, caminhando em direção a cada "waypoint" e "teleportando" diretamente para ele quando o passo é maior que a distância até o waypoint.
+
 ```
 patrulhar -----viu-player----> perseguir
 perseguir ----perdeu-player--> farejar
